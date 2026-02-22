@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<addon scheme="3.0">
+    <id>advanced_saved_lists</id>
+    <version>1.2.0</version>
+    <default_language>en</default_language>
+    <priority>150</priority>
+    <status>active</status>
+    <auto_install>MULTIVENDOR,ULTIMATE</auto_install>
+
+    <compatibility>
+        <core_version>
+            <min>4.17.0</min>
+        </core_version>
+    </compatibility>
+
+    <settings layout="separate">
+        <sections>
+            <section id="general">
+                <items>
+                    <item id="enable_in_cart">
+                        <type>checkbox</type>
+                        <default_value>Y</default_value>
+                        <variants/>
+                    </item>
+                    <item id="save_for_later_list_name">
+                        <type>input</type>
+                        <default_value>Save for later</default_value>
+                        <variants/>
+                    </item>
+                    <item id="max_lists_per_user">
+                        <type>input</type>
+                        <default_value>20</default_value>
+                        <variants/>
+                    </item>
+                    <item id="allow_guest_lists">
+                        <type>checkbox</type>
+                        <default_value>Y</default_value>
+                        <variants/>
+                    </item>
+                    <item id="allow_public_lists">
+                        <type>checkbox</type>
+                        <default_value>Y</default_value>
+                        <variants/>
+                    </item>
+                    
+                    <item id="show_add_to_list_button">
+                        <type>checkbox</type>
+                        <default_value>Y</default_value>
+                        <variants/>
+                    </item>
+
+                    <item id="allow_email_sharing">
+                        <type>checkbox</type>
+                        <default_value>Y</default_value>
+                        <variants/>
+                    </item>
+                </items>
+            </section>
+        </sections>
+    </settings>
+
+    <functions>
+        <item for="install">fn_advanced_saved_lists_install</item>
+        <item for="uninstall">fn_advanced_saved_lists_uninstall</item>
+    </functions>
+</addon>

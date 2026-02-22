@@ -1,0 +1,285 @@
+msgid ""
+msgstr "Project-Id-Version: tygh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Deutsch\n"
+"Language: de_DE\n"
+
+msgctxt "Addons::name::advanced_saved_lists"
+msgid "Advanced Saved Lists (Amazon-like)"
+msgstr "Erweiterte Listen (Amazon-like)"
+
+msgctxt "Addons::description::advanced_saved_lists"
+msgid "Multiple saved lists + an Amazon-like "Save for later" section inside the cart."
+msgstr "Mehrere Listen + ein „Später kaufen“-Bereich direkt im Warenkorb (Amazon-like)."
+
+msgctxt "SettingsSections::advanced_saved_lists::general"
+msgid "General"
+msgstr "Allgemein"
+
+msgctxt "SettingsOptions::advanced_saved_lists::enable_in_cart"
+msgid "Enable "Save for later" in cart"
+msgstr "„Später kaufen“ im Warenkorb aktivieren"
+
+msgctxt "SettingsOptions::advanced_saved_lists::save_for_later_list_name"
+msgid "Save for later list name"
+msgstr "Name der „Später kaufen“-Liste"
+
+msgctxt "SettingsOptions::advanced_saved_lists::max_lists_per_user"
+msgid "Max lists per user"
+msgstr "Max. Listen pro Nutzer"
+
+msgctxt "SettingsOptions::advanced_saved_lists::allow_guest_lists"
+msgid "Allow guest lists"
+msgstr "Listen für Gäste erlauben"
+
+msgctxt "SettingsOptions::advanced_saved_lists::allow_public_lists"
+msgid "Allow public lists"
+msgstr "Öffentliche Listen erlauben"
+
+msgctxt "SettingsOptions::advanced_saved_lists::allow_email_sharing"
+msgid "Allow email sharing"
+msgstr "Teilen per E-Mail erlauben"
+
+msgctxt "SettingsOptions::advanced_saved_lists::show_add_to_list_button"
+msgid "Show "Add to list" button on product cards"
+msgstr "„Zur Liste hinzufügen“-Button anzeigen"
+
+msgctxt "Languages::asl_saved_lists"
+msgid "Saved lists"
+msgstr "Listen"
+
+msgctxt "Languages::advanced_saved_lists.my_lists"
+msgid "My lists"
+msgstr "Meine Listen"
+
+msgctxt "Languages::advanced_saved_lists.create_list"
+msgid "Create list"
+msgstr "Liste erstellen"
+
+msgctxt "Languages::advanced_saved_lists.create_and_add"
+msgid "Create list and add"
+msgstr "Liste erstellen & hinzufügen"
+
+msgctxt "Languages::advanced_saved_lists.list_name"
+msgid "List name"
+msgstr "Listenname"
+
+msgctxt "Languages::advanced_saved_lists.new_list_name"
+msgid "New list name"
+msgstr "Neuer Listenname"
+
+msgctxt "Languages::advanced_saved_lists.choose_list"
+msgid "Choose a list"
+msgstr "Liste auswählen"
+
+msgctxt "Languages::advanced_saved_lists.add_to_list"
+msgid "Add to list"
+msgstr "Zur Liste"
+
+msgctxt "Languages::advanced_saved_lists.add"
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgctxt "Languages::advanced_saved_lists.items"
+msgid "items"
+msgstr "Artikel"
+
+msgctxt "Languages::advanced_saved_lists.save_for_later"
+msgid "Save for later"
+msgstr "Später kaufen"
+
+msgctxt "Languages::advanced_saved_lists.save_for_later_action"
+msgid "Save for later"
+msgstr "Später kaufen"
+
+msgctxt "Languages::advanced_saved_lists.saved_for_later_in_cart"
+msgid "Saved for later"
+msgstr "Später kaufen"
+
+msgctxt "Languages::advanced_saved_lists.moved_to_save_for_later"
+msgid "Moved to "Save for later"."
+msgstr "In „Später kaufen“ verschoben."
+
+msgctxt "Languages::advanced_saved_lists.moved_to_cart"
+msgid "Moved to cart."
+msgstr "In den Warenkorb verschoben."
+
+msgctxt "Languages::advanced_saved_lists.move_to_cart"
+msgid "Move to cart"
+msgstr "In den Warenkorb"
+
+msgctxt "Languages::advanced_saved_lists.move_to_list"
+msgid "Move to list"
+msgstr "In Liste verschieben"
+
+msgctxt "Languages::advanced_saved_lists.move"
+msgid "Move"
+msgstr "Verschieben"
+
+msgctxt "Languages::advanced_saved_lists.remove"
+msgid "Remove"
+msgstr "Entfernen"
+
+msgctxt "Languages::advanced_saved_lists.clear"
+msgid "Clear"
+msgstr "Leeren"
+
+msgctxt "Languages::advanced_saved_lists.rename_list"
+msgid "Rename list"
+msgstr "Liste umbenennen"
+
+msgctxt "Languages::advanced_saved_lists.back_to_lists"
+msgid "Back to lists"
+msgstr "Zurück zu den Listen"
+
+msgctxt "Languages::advanced_saved_lists.privacy"
+msgid "Privacy"
+msgstr "Sichtbarkeit"
+
+msgctxt "Languages::advanced_saved_lists.private"
+msgid "Private"
+msgstr "Privat"
+
+msgctxt "Languages::advanced_saved_lists.public"
+msgid "Public"
+msgstr "Öffentlich"
+
+msgctxt "Languages::advanced_saved_lists.share"
+msgid "Share"
+msgstr "Teilen"
+
+msgctxt "Languages::advanced_saved_lists.share_link"
+msgid "Share link"
+msgstr "Teil-Link"
+
+msgctxt "Languages::advanced_saved_lists.share_by_email"
+msgid "Share by email"
+msgstr "Per E-Mail teilen"
+
+msgctxt "Languages::advanced_saved_lists.send"
+msgid "Send"
+msgstr "Senden"
+
+msgctxt "Languages::advanced_saved_lists.shared"
+msgid "List has been shared."
+msgstr "Liste wurde geteilt."
+
+msgctxt "Languages::advanced_saved_lists.share_failed"
+msgid "Sharing failed."
+msgstr "Teilen fehlgeschlagen."
+
+msgctxt "Languages::advanced_saved_lists.list_created"
+msgid "List created."
+msgstr "Liste erstellt."
+
+msgctxt "Languages::advanced_saved_lists.list_updated"
+msgid "List updated."
+msgstr "Liste aktualisiert."
+
+msgctxt "Languages::advanced_saved_lists.list_deleted"
+msgid "List deleted."
+msgstr "Liste gelöscht."
+
+msgctxt "Languages::advanced_saved_lists.item_added"
+msgid "Item added."
+msgstr "Hinzugefügt."
+
+msgctxt "Languages::advanced_saved_lists.item_removed"
+msgid "Item removed."
+msgstr "Entfernt."
+
+msgctxt "Languages::advanced_saved_lists.item_updated"
+msgid "Item updated."
+msgstr "Aktualisiert."
+
+msgctxt "Languages::advanced_saved_lists.item_moved"
+msgid "Item moved."
+msgstr "Verschoben."
+
+msgctxt "Languages::advanced_saved_lists.price_changed"
+msgid "Price changed since you saved this item."
+msgstr "Preis hat sich seit dem Speichern geändert."
+
+msgctxt "Languages::advanced_saved_lists.low_stock"
+msgid "Not enough stock for the saved quantity."
+msgstr "Nicht genügend Bestand für die gespeicherte Menge."
+
+msgctxt "Languages::advanced_saved_lists.product_unavailable"
+msgid "Product unavailable"
+msgstr "Produkt nicht verfügbar"
+
+msgctxt "Languages::advanced_saved_lists.was"
+msgid "Was"
+msgstr "Vorher"
+
+msgctxt "Languages::advanced_saved_lists.option"
+msgid "Option"
+msgstr "Option"
+
+msgctxt "Languages::advanced_saved_lists.max_lists_reached"
+msgid "You have reached the maximum number of lists."
+msgstr "Maximale Anzahl an Listen erreicht."
+
+msgctxt "Languages::advanced_saved_lists.admin_saved_lists"
+msgid "Saved lists"
+msgstr "Listen"
+
+msgctxt "Languages::advanced_saved_lists.owner"
+msgid "Owner"
+msgstr "Besitzer"
+
+msgctxt "Languages::advanced_saved_lists.type"
+msgid "Type"
+msgstr "Typ"
+
+msgctxt "Languages::advanced_saved_lists.list"
+msgid "List"
+msgstr "Liste"
+
+msgctxt "Languages::advanced_saved_lists.share_hash"
+msgid "Share token"
+msgstr "Teilen-Token"
+
+msgctxt "Languages::advanced_saved_lists.stored_price"
+msgid "Stored price"
+msgstr "Gespeicherter Preis"
+
+msgctxt "Languages::advanced_saved_lists.updated"
+msgid "Updated"
+msgstr "Aktualisiert"
+
+msgctxt "Languages::advanced_saved_lists.email_subject_share_list"
+msgid "Shared list"
+msgstr "Geteilte Liste"
+
+msgctxt "Languages::advanced_saved_lists.email_body_share_list"
+msgid "A list has been shared with you: [list]"
+msgstr "Eine Liste wurde mit dir geteilt: [list]"
+
+msgctxt "Languages::advanced_saved_lists.email_footer"
+msgid "This email was sent by an online store."
+msgstr "Diese E-Mail wurde von einem Online-Shop versendet."
+
+msgctxt "Languages::advanced_saved_lists.already_in_cart"
+msgid "This item is already in your cart."
+msgstr "Artikel ist bereits im Warenkorb."
+
+msgctxt "Languages::advanced_saved_lists.already_exists_in_list"
+msgid "This item already exists in the selected list."
+msgstr "Artikel ist bereits in der Liste vorhanden."
+
+msgctxt "Languages::advanced_saved_lists.already_exists_in_save_for_later"
+msgid "This item is already saved for later."
+msgstr "Artikel ist bereits unter „Später kaufen“."
+
+msgctxt "Languages::advanced_saved_lists.badge_price_changed"
+msgid "Price changed"
+msgstr "Preis geändert"
+
+msgctxt "Languages::advanced_saved_lists.badge_low_stock"
+msgid "Low stock"
+msgstr "Wenig Bestand"
+
+msgctxt "Languages::advanced_saved_lists.badge_unavailable"
+msgid "Unavailable"
+msgstr "Nicht verfügbar"
